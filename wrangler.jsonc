@@ -1,0 +1,10 @@
+{
+  "name": "status-mail-relay",
+  "main": "src/relay.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  // Cloudflare Email Sending. On the Workers Free plan it only delivers to verified destination addresses.
+  "send_email": [{ "name": "EMAIL" }],
+  "vars": { "MAIL_FROM": "status@yuiseki.net" }
+  // Secrets (wrangler secret put): RELAY_TOKEN, MAIL_TO
+}
